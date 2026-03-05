@@ -24,7 +24,7 @@
 
   /* ── MASTHEAD ── */
   .masthead {
-    padding:48px 36px 20px;
+    padding:28px 36px 14px;
     border-bottom:3px solid var(--ink);
   }
   .masthead-label {
@@ -45,22 +45,22 @@
   /* ── TABS ── */
   .tabs {
     display:flex; border-bottom:2px solid var(--ink);
-    background:#fff; position:sticky; top:0; z-index:100;
+    background:#f5f5f5; position:sticky; top:0; z-index:100;
   }
   .tab-btn {
     font-family:'IBM Plex Mono',monospace;
     font-size:10px; letter-spacing:2px; text-transform:uppercase;
-    padding:13px 22px; background:none; border:none; cursor:pointer;
-    color:#aaa; border-bottom:3px solid transparent; margin-bottom:-2px;
-    transition:color 0.15s;
+    padding:9px 18px; background:#f5f5f5; border:none; cursor:pointer;
+    color:#999; border-bottom:3px solid transparent; margin-bottom:-2px;
+    transition:all 0.15s; flex:1; text-align:center;
   }
-  .tab-btn:hover { color:var(--ink); }
-  .tab-btn.active { color:var(--ink); border-bottom-color:var(--ink); font-weight:600; }
+  .tab-btn:hover { color:var(--ink); background:#ebebeb; }
+  .tab-btn.active { background:#fff; color:var(--ink); border-bottom-color:var(--ink); font-weight:700; }
 
   /* ── BACKUP BAR ── */
   .backup-bar {
     display:flex; align-items:center; gap:8px; flex-wrap:wrap;
-    padding:14px 36px; background:#fafafa; border-top:1px solid #ebebeb; margin-top:60px;
+    padding:10px 36px; background:#fafafa; border-top:1px solid #ebebeb; margin-top:40px;
   }
   .backup-label { font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:2px; text-transform:uppercase; color:#bbb; }
   .backup-btn {
@@ -78,12 +78,12 @@
   .backup-status.err { color:var(--hw); }
 
   /* ── TAB CONTENT ── */
-  .tab-content { display:none; padding:36px 36px 0; }
+  .tab-content { display:none; padding:22px 36px 0; }
   .tab-content.active { display:block; }
 
   /* ── LEGEND PILLS ── */
   .legend {
-    display:flex; gap:8px; flex-wrap:wrap; margin-bottom:36px;
+    display:flex; gap:6px; flex-wrap:wrap; margin-bottom:20px;
   }
   .pill {
     display:flex; align-items:center; gap:6px;
@@ -108,13 +108,13 @@
   }
 
   /* ── CORE ROUTINE TABLE ── */
-  .routine-table { width:100%; border-collapse:collapse; margin-bottom:48px; }
+  .routine-table { width:100%; border-collapse:collapse; margin-bottom:24px; }
 
   .routine-table tr { border-bottom:1px solid #f0f0f0; }
   .routine-table tr:last-child { border-bottom:none; }
   .routine-table tr:hover td { background:#fafafa; }
 
-  .routine-table td { padding:11px 8px; vertical-align:top; }
+  .routine-table td { padding:7px 8px; vertical-align:top; }
 
   .rt-time {
     font-family:'Barlow Condensed',sans-serif;
@@ -133,7 +133,7 @@
   .rt-bar-inner.so { background:var(--so); }
   .rt-bar-inner.re { background:var(--re); }
 
-  .rt-text { font-family:'Barlow',sans-serif; font-weight:700; font-size:14px; line-height:1.5; padding-left:6px; }
+  .rt-text { font-family:'Barlow',sans-serif; font-weight:700; font-size:13.5px; line-height:1.5; padding-left:6px; text-transform:uppercase; letter-spacing:0.3px; }
   tr.hw .rt-text { color:var(--hw); }
   tr.sw .rt-text { color:var(--sw); }
   tr.so .rt-text { color:var(--so); }
@@ -141,7 +141,8 @@
   .rt-text .caps { font-family:'Barlow',sans-serif; font-weight:800; text-transform:uppercase; font-size:11.5px; letter-spacing:0.5px; }
   .rt-text .note {
     font-family:'Barlow',sans-serif; font-weight:400;
-    font-size:13px; color:#777; display:block; margin-top:3px;
+    font-size:12px; color:#888; display:block; margin-top:3px;
+    text-transform:none; letter-spacing:0;
   }
 
   /* ── WEEKLY GRID ── */
@@ -198,7 +199,7 @@
   /* ── CHECKLIST TAB ── */
   .daily-header {
     display:flex; align-items:center; justify-content:space-between;
-    margin-bottom:24px; padding-bottom:12px; border-bottom:2px solid var(--ink);
+    margin-bottom:14px; padding-bottom:10px; border-bottom:2px solid var(--ink);
     flex-wrap:wrap; gap:10px;
   }
   .daily-title { font-family:'Barlow Condensed',sans-serif; font-weight:900; font-size:26px; letter-spacing:1px; text-transform:uppercase; }
@@ -219,9 +220,9 @@
 
   /* Progress bars */
   .progress-row {
-    display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-bottom:28px;
+    display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-bottom:18px;
   }
-  .prog-block { padding:12px 14px; border-radius:4px; border:1.5px solid #eee; }
+  .prog-block { padding:9px 12px; border-radius:4px; border:1.5px solid #eee; }
   .prog-block.hw { background:var(--hw-light); border-color:var(--hw-mid); }
   .prog-block.sw { background:var(--sw-light); border-color:var(--sw-mid); }
   .prog-block.so { background:var(--so-light); border-color:var(--so-mid); }
@@ -259,7 +260,7 @@
   .day-badge.re { background:var(--re-light); color:var(--re); border:1.5px solid var(--re-mid); }
 
   /* Check sections */
-  .check-section { margin-bottom:24px; }
+  .check-section { margin-bottom:14px; }
   .check-section-head {
     font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:2.5px; text-transform:uppercase;
     padding:7px 10px; margin-bottom:6px; border-radius:3px;
@@ -272,7 +273,7 @@
 
   .check-row {
     display:flex; align-items:flex-start; gap:11px;
-    padding:10px 10px; border-bottom:1px solid #f5f5f5;
+    padding:7px 10px; border-bottom:1px solid #f5f5f5;
     cursor:pointer; border-radius:3px; transition:background 0.1s;
   }
   .check-row:hover { background:#fafafa; }
@@ -294,7 +295,7 @@
 
   .check-label-wrap { flex:1; }
   .check-time { font-family:'IBM Plex Mono',monospace; font-size:9px; color:#ccc; margin-bottom:2px; letter-spacing:1px; }
-  .check-label { font-family:'Barlow',sans-serif; font-weight:700; font-size:13.5px; color:var(--ink); line-height:1.4; }
+  .check-label { font-family:'Barlow',sans-serif; font-weight:700; font-size:13.5px; color:var(--ink); line-height:1.4; text-transform:uppercase; letter-spacing:0.3px; }
 
   .check-note {
     width:100%; margin-top:7px; padding:6px 9px;
@@ -308,7 +309,7 @@
   /* ── STATS TAB ── */
   .stats-header {
     display:flex; align-items:center; justify-content:space-between;
-    margin-bottom:28px; padding-bottom:12px; border-bottom:2px solid var(--ink);
+    margin-bottom:10px; padding-bottom:8px; border-bottom:2px solid var(--ink);
     flex-wrap:wrap; gap:10px;
   }
   .stats-title { font-family:'Barlow Condensed',sans-serif; font-weight:900; font-size:26px; letter-spacing:1px; text-transform:uppercase; }
@@ -322,8 +323,8 @@
   .week-nav-btn:hover { background:#f5f5f5; }
   .week-label { font-family:'IBM Plex Mono',monospace; font-size:10px; letter-spacing:1px; color:#777; min-width:150px; text-align:center; }
 
-  .overview-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:32px; }
-  .ov-card { padding:16px; border:1.5px solid #eee; border-radius:4px; text-align:center; }
+  .overview-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-bottom:0; padding-bottom:10px; border-bottom:1px solid #e8e8e8; }
+  .ov-card { padding:8px 10px; border:1.5px solid #eee; border-radius:4px; text-align:center; }
   .ov-card.total { border-color:var(--ink); }
   .ov-val { font-family:'Barlow Condensed',sans-serif; font-weight:900; font-size:34px; line-height:1; letter-spacing:0.5px; }
   .ov-card.hw .ov-val { color:var(--hw); }
@@ -335,20 +336,23 @@
   .ov-card.sw .ov-label { color:var(--sw); }
   .ov-card.so .ov-label { color:var(--so); }
 
-  .chart-wrap { margin-bottom:32px; }
-  .chart-label { font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:3px; text-transform:uppercase; color:#aaa; margin-bottom:14px; }
-  .bar-chart { display:grid; grid-template-columns:repeat(7,1fr); gap:8px; align-items:end; height:160px; }
-  .bar-day { display:flex; flex-direction:column; align-items:center; gap:3px; height:100%; justify-content:flex-end; }
-  .bar-stack { width:100%; display:flex; flex-direction:column; gap:1px; border-radius:3px 3px 0 0; overflow:hidden; }
+  .chart-wrap { margin-bottom:0; padding:8px 0 10px; }
+  .chart-label { font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:3px; text-transform:uppercase; color:#aaa; margin-bottom:4px; padding-bottom:6px; border-bottom:2px solid var(--ink); }
+  .bar-chart { display:grid; grid-template-columns:repeat(7,1fr); gap:6px; align-items:end; }
+  .bar-day { display:flex; flex-direction:column; align-items:center; gap:0; }
+  .bar-stack { width:100%; display:flex; flex-direction:column-reverse; gap:1px; border-radius:3px 3px 0 0; overflow:hidden; }
   .bar-seg { width:100%; }
   .bar-seg.hw { background:var(--hw); }
   .bar-seg.sw { background:var(--sw); }
   .bar-seg.so { background:var(--so); }
-  .bar-day-label { font-family:'IBM Plex Mono',monospace; font-size:8.5px; letter-spacing:1px; text-transform:uppercase; color:#aaa; }
-  .bar-day-pct { font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:12px; color:var(--ink); }
+  .bar-day-label { font-family:'IBM Plex Mono',monospace; font-size:7.5px; letter-spacing:0.5px; text-transform:uppercase; color:#aaa; line-height:1; margin-top:0; }
+  .bar-day-header { display:grid; grid-template-columns:repeat(7,1fr); gap:6px; width:100%; }
+  .bar-day-header-cell { font-family:'IBM Plex Mono',monospace; font-size:8px; letter-spacing:0.5px; text-transform:uppercase; color:#aaa; text-align:center; line-height:1; padding:2px 0; }
+  .bar-day-header-cell.is-today { color:var(--ink); font-weight:700; }
+  .bar-day-pct { font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:10px; color:var(--ink); line-height:1; }
   .bar-day.is-today .bar-day-label { color:var(--ink); font-weight:700; }
 
-  .stats-bottom { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  .stats-bottom { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:10px; }
   .sb-title { font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:3px; text-transform:uppercase; color:#aaa; margin-bottom:12px; padding-bottom:8px; border-bottom:1px solid #eee; }
   .cat-table { width:100%; border-collapse:collapse; }
   .cat-table th { font-family:'IBM Plex Mono',monospace; font-size:8.5px; letter-spacing:1px; text-transform:uppercase; color:#ccc; padding:5px 0; text-align:left; border-bottom:1px solid #eee; }
@@ -357,7 +361,7 @@
   .mini-bar { height:5px; background:#f0f0f0; border-radius:3px; overflow:hidden; margin-top:3px; }
   .mini-bar-fill { height:100%; border-radius:3px; }
 
-  .streak-row { display:flex; align-items:center; justify-content:space-between; padding:8px 0; border-bottom:1px solid #f8f8f8; }
+  .streak-row { display:flex; align-items:center; justify-content:space-between; padding:6px 0; border-bottom:1px solid #f8f8f8; }
   .streak-label { font-family:'Barlow',sans-serif; font-size:13px; color:var(--ink); }
   .streak-val { font-family:'Barlow Condensed',sans-serif; font-weight:800; font-size:18px; letter-spacing:0.5px; }
   .streak-val.hw { color:var(--hw); }
@@ -385,7 +389,7 @@
     max-width:520px;
   }
   /* Card body: category light background */
-  .var-card-body { padding:18px 22px; }
+  .var-card-body { padding:12px 18px; }
   .var-card.hw .var-card-body { background:var(--hw-light); border-color:var(--hw-mid); }
   .var-card.sw .var-card-body { background:var(--sw-light); border-color:var(--sw-mid); }
   .var-card.so .var-card-body { background:var(--so-light); border-color:var(--so-mid); }
@@ -398,8 +402,8 @@
 
   .var-task {
     font-family:'Barlow',sans-serif;
-    font-weight:700; font-size:14px; color:var(--ink); line-height:1.65;
-    padding:10px 0; border-bottom:1px solid rgba(0,0,0,0.06);
+    font-weight:700; font-size:13.5px; color:var(--ink); line-height:1.65; text-transform:uppercase; letter-spacing:0.3px;
+    padding:7px 0; border-bottom:1px solid rgba(0,0,0,0.06);
     display:flex; align-items:center; gap:10px;
   }
   .var-task:last-child { border-bottom:none; }
@@ -414,7 +418,7 @@
     .tab-btn { padding:11px 12px; font-size:8.5px; }
     .progress-row,.overview-grid { grid-template-columns:repeat(2,1fr); }
     .stats-bottom { grid-template-columns:1fr; }
-    .bar-chart { height:120px; }
+
     .var-day-name { font-size:34px; }
   }
 
@@ -456,11 +460,11 @@
 
   /* Monthly overview cards */
   .month-overview {
-    display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:32px;
+    display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-bottom:20px;
   }
 
   /* Trend sparkline area */
-  .spark-wrap { margin-bottom:32px; }
+  .spark-wrap { margin-bottom:20px; }
   .spark-title { font-family:'IBM Plex Mono',monospace; font-size:9px; letter-spacing:3px; text-transform:uppercase; color:#aaa; margin-bottom:12px; }
   .spark-chart { display:flex; align-items:flex-end; gap:3px; height:80px; }
   .spark-bar-wrap { flex:1; display:flex; flex-direction:column; align-items:center; gap:2px; height:100%; justify-content:flex-end; }
@@ -492,17 +496,15 @@
 
 <!-- MASTHEAD -->
 <div class="masthead">
-  <div class="masthead-label">Protokol Pemulihan — Ramadan Edition</div>
   <h1>Rundown Robotik</h1>
-  <p class="slogan">"Gerakkan tubuh dulu, mood kemudian."</p>
 </div>
 
 <!-- TABS -->
 <div class="tabs">
-  <button class="tab-btn active" onclick="switchTab('rundown',this)">01 — Jadwal</button>
-  <button class="tab-btn" onclick="switchTab('harian',this)">02 — Harian</button>
-  <button class="tab-btn" onclick="switchTab('mingguan',this)">03 — Mingguan</button>
-  <button class="tab-btn" onclick="switchTab('bulanan',this)">04 — Bulanan</button>
+  <button class="tab-btn active" onclick="switchTab('rundown',this)">Jadwal</button>
+  <button class="tab-btn" onclick="switchTab('harian',this)">Laporan Harian</button>
+  <button class="tab-btn" onclick="switchTab('mingguan',this)">Laporan Mingguan</button>
+  <button class="tab-btn" onclick="switchTab('bulanan',this)">Laporan Bulanan</button>
 </div>
 
 <!-- IMPORT MODAL -->
@@ -524,10 +526,10 @@
 <div id="tab-rundown" class="tab-content active">
 
   <!-- Day header above table — rendered by JS -->
-  <div id="rundown-day-header" style="margin-bottom:20px;padding-bottom:16px;border-bottom:2px solid var(--ink);display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;">
-    <div id="rdh-dayname" style="font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:clamp(38px,7vw,60px);line-height:1;color:var(--ink);letter-spacing:1px;text-transform:uppercase;"></div>
+  <div id="rundown-day-header" style="margin-bottom:6px;padding-bottom:6px;border-bottom:2px solid var(--ink);display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;">
+    <div id="rdh-dayname" style="font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:clamp(22px,4vw,34px);line-height:1;color:var(--ink);letter-spacing:1px;text-transform:uppercase;"></div>
     <div>
-      <div id="rdh-date" style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#aaa;margin-bottom:6px;"></div>
+      <div id="rdh-date" style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#aaa;margin-bottom:3px;"></div>
       <div id="rdh-focus" style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;padding:3px 10px;border-radius:10px;display:inline-block;"></div>
     </div>
     <div style="margin-left:auto;display:flex;gap:8px;align-items:center;">
@@ -549,7 +551,7 @@
       <td class="rt-time">05:00</td>
       <td class="rt-bar"><div class="rt-bar-inner so"></div></td>
       <td class="rt-text">
-        Shalat Subuh + Basuh muka air dingin
+        SHALAT SUBUH + BASUH MUKA AIR DINGIN
         <span class="note">Dilarang buka HP sampai jam 07:00.</span>
       </td>
     </tr>
@@ -557,7 +559,7 @@
       <td class="rt-time">07:00</td>
       <td class="rt-bar"><div class="rt-bar-inner hw"></div></td>
       <td class="rt-text">
-        Buka jendela / ke teras — <span class="caps">15 menit cahaya pagi</span>
+        BUKA JENDELA / KE TERAS — 15 MENIT CAHAYA PAGI
         <span class="note">Menstabilkan ritme sirkadian.</span>
       </td>
     </tr>
@@ -565,7 +567,7 @@
       <td class="rt-time">08:30</td>
       <td class="rt-bar"><div class="rt-bar-inner sw"></div></td>
       <td class="rt-text">
-        Sesi Tesis — <span class="caps">minimal 15 menit</span>
+        SESI TESIS — MINIMAL 15 MENIT
         <span class="note">Buka file dulu, pikirkan selesai belakangan.</span>
       </td>
     </tr>
@@ -573,7 +575,7 @@
       <td class="rt-time">16:30</td>
       <td class="rt-bar"><div class="rt-bar-inner re"></div></td>
       <td class="rt-text">
-        Jalan kaki di luar rumah — <span class="caps">10 menit</span>
+        JALAN KAKI DI LUAR RUMAH — 10 MENIT
         <span class="note">Tanpa HP. Wajib keluar kamar.</span>
       </td>
     </tr>
@@ -581,7 +583,7 @@
       <td class="rt-time">18:15</td>
       <td class="rt-bar"><div class="rt-bar-inner hw"></div></td>
       <td class="rt-text">
-        Berbuka + langsung cuci piring (berdiri)
+        BERBUKA + LANGSUNG CUCI PIRING (BERDIRI)
         <span class="note">Dilarang rebahan kurang dari 30 menit setelah makan.</span>
       </td>
     </tr>
@@ -589,17 +591,17 @@
       <td class="rt-time">21:00</td>
       <td class="rt-bar"><div class="rt-bar-inner hw"></div></td>
       <td class="rt-text">
-        <span class="caps">Tidur — Hard Stop</span>
+        TIDUR — HARD STOP
         <span class="note">Tidak ada gadget di kasur.</span>
       </td>
     </tr>
   </table>
 
   <!-- Single-day variation card -->
-  <div id="var-card-wrap" style="margin-top:32px"></div>
+  <div id="var-card-wrap" style="margin-top:18px"></div>
 
   <!-- Legend at bottom -->
-  <div class="legend" style="margin-top:40px">
+  <div class="legend" style="margin-top:22px">
     <div class="pill hw"><div class="pill-dot"></div>Hardware</div>
     <div class="pill sw"><div class="pill-dot"></div>Software</div>
     <div class="pill so"><div class="pill-dot"></div>Sosial</div>
@@ -645,32 +647,32 @@
     </div>
     <div class="check-row core-item" data-cat="core" data-id="c2" onclick="toggle(this)">
       <div class="check-box"><svg width="10" height="8" viewBox="0 0 10 8"><polyline points="1,4 4,7 9,1" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="check-label-wrap"><div class="check-time">05:00</div><div class="check-label">Shalat Subuh + basuh muka air dingin</div>
+      <div class="check-label-wrap"><div class="check-time">05:00</div><div class="check-label">SHALAT SUBUH + BASUH MUKA AIR DINGIN</div>
         <textarea class="check-note" placeholder="Catatan..." rows="1" onclick="event.stopPropagation()"></textarea></div>
     </div>
     <div class="check-row core-item" data-cat="core" data-id="c3" onclick="toggle(this)">
       <div class="check-box"><svg width="10" height="8" viewBox="0 0 10 8"><polyline points="1,4 4,7 9,1" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="check-label-wrap"><div class="check-time">07:00</div><div class="check-label">Buka jendela / teras — 15 menit cahaya pagi</div>
+      <div class="check-label-wrap"><div class="check-time">07:00</div><div class="check-label">BUKA JENDELA / TERAS — 15 MENIT CAHAYA PAGI</div>
         <textarea class="check-note" placeholder="Catatan..." rows="1" onclick="event.stopPropagation()"></textarea></div>
     </div>
     <div class="check-row core-item" data-cat="core" data-id="c4" onclick="toggle(this)">
       <div class="check-box"><svg width="10" height="8" viewBox="0 0 10 8"><polyline points="1,4 4,7 9,1" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="check-label-wrap"><div class="check-time">16:30</div><div class="check-label">Jalan kaki di luar rumah 10 menit (tanpa HP)</div>
+      <div class="check-label-wrap"><div class="check-time">16:30</div><div class="check-label">JALAN KAKI DI LUAR RUMAH 10 MENIT (TANPA HP)</div>
         <textarea class="check-note" placeholder="Catatan..." rows="1" onclick="event.stopPropagation()"></textarea></div>
     </div>
     <div class="check-row core-item" data-cat="core" data-id="c5" onclick="toggle(this)">
       <div class="check-box"><svg width="10" height="8" viewBox="0 0 10 8"><polyline points="1,4 4,7 9,1" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="check-label-wrap"><div class="check-time">18:15</div><div class="check-label">Berbuka + cuci piring langsung (tidak rebahan 30 mnt)</div>
+      <div class="check-label-wrap"><div class="check-time">18:15</div><div class="check-label">BERBUKA + CUCI PIRING LANGSUNG (TIDAK REBAHAN 30 MNT)</div>
         <textarea class="check-note" placeholder="Catatan..." rows="1" onclick="event.stopPropagation()"></textarea></div>
     </div>
     <div class="check-row core-item" data-cat="core" data-id="c6" onclick="toggle(this)">
       <div class="check-box"><svg width="10" height="8" viewBox="0 0 10 8"><polyline points="1,4 4,7 9,1" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="check-label-wrap"><div class="check-time">08:30</div><div class="check-label">Sesi tesis minimal 15 menit</div>
+      <div class="check-label-wrap"><div class="check-time">08:30</div><div class="check-label">SESI TESIS MINIMAL 15 MENIT</div>
         <textarea class="check-note" placeholder="Catatan..." rows="1" onclick="event.stopPropagation()"></textarea></div>
     </div>
     <div class="check-row core-item" data-cat="core" data-id="c7" onclick="toggle(this)">
       <div class="check-box"><svg width="10" height="8" viewBox="0 0 10 8"><polyline points="1,4 4,7 9,1" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="check-label-wrap"><div class="check-time">21:00</div><div class="check-label">Tidur — tanpa gadget di kasur</div>
+      <div class="check-label-wrap"><div class="check-time">21:00</div><div class="check-label">TIDUR — TANPA GADGET DI KASUR</div>
         <textarea class="check-note" placeholder="Catatan..." rows="1" onclick="event.stopPropagation()"></textarea></div>
     </div>
   </div>
@@ -688,10 +690,13 @@
 
   <div class="stats-header">
     <div class="stats-title">Statistik Mingguan</div>
-    <div class="week-nav">
-      <button class="week-nav-btn" onclick="changeWeek(-1)">←</button>
-      <div class="week-label" id="week-label">—</div>
-      <button class="week-nav-btn" onclick="changeWeek(1)">→</button>
+    <div>
+      <div class="week-nav">
+        <button class="week-nav-btn" onclick="changeWeek(-1)">←</button>
+        <div class="week-label" id="week-label">—</div>
+        <button class="week-nav-btn" onclick="changeWeek(1)">→</button>
+      </div>
+      <div class="bar-day-header" id="bar-day-header" style="margin-top:6px;"></div>
     </div>
   </div>
 
@@ -704,6 +709,7 @@
 
   <div class="chart-wrap">
     <div class="chart-label">Penyelesaian Per Hari</div>
+    <div class="bar-day-header" id="bar-day-header"></div>
     <div class="bar-chart" id="bar-chart"></div>
   </div>
 
@@ -781,9 +787,6 @@
 
 </div><!-- /tab-bulanan -->
 
-<footer style="margin-top:60px;border-top:1px solid #eee;padding-top:14px;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;color:#ccc;text-transform:uppercase;padding-left:36px;padding-right:36px;">
-  Protokol Pemulihan Harian // Ramadan Edition // Gerakkan tubuh dulu, mood kemudian
-</footer>
 
 <script>
 // ── CONFIG ──
@@ -793,13 +796,13 @@ const CORE_MAX  = CORE_IDS.length;
 
 // Daily variation config
 const DAY_VARIANTS = {
-  1: { cat:'hw', label:'Hardware', items:[{id:'v1',text:'Minum vitamin tepat waktu'},{id:'v2',text:'Tidak rebahan setelah makan'}] },
-  2: { cat:'hw', label:'Hardware', items:[{id:'v1',text:'Minum vitamin tepat waktu'},{id:'v2',text:'Tidak rebahan setelah makan'}] },
-  3: { cat:'sw', label:'Software', items:[{id:'v1',text:'Cicil 1–2 paragraf tesis'},{id:'v2',text:'Rapikan file di laptop'}] },
-  4: { cat:'sw', label:'Software', items:[{id:'v1',text:'Cicil 1–2 paragraf tesis'},{id:'v2',text:'Rapikan file di laptop'}] },
-  5: { cat:'so', label:'Sosial',   items:[{id:'v1',text:'Sapa 1–2 orang dengan kalimat pendek'},{id:'v2',text:'Tanya kabar tetangga / penjual'}] },
-  6: { cat:'re', label:'Grounding',items:[{id:'v1',text:'Bersihkan kamar'},{id:'v2',text:'Rapikan meja kerja secara fisik'}] },
-  0: { cat:'re', label:'Recharge', items:[{id:'v1',text:'Jalan santai lebih lama'},{id:'v2',text:'Siapkan stok vitamin & keperluan Senin'}] },
+  1: { cat:'hw', label:'Hardware', items:[{id:'v1',text:'MINUM VITAMIN TEPAT WAKTU'},{id:'v2',text:'TIDAK REBAHAN SETELAH MAKAN'}] },
+  2: { cat:'hw', label:'Hardware', items:[{id:'v1',text:'MINUM VITAMIN TEPAT WAKTU'},{id:'v2',text:'TIDAK REBAHAN SETELAH MAKAN'}] },
+  3: { cat:'sw', label:'Software', items:[{id:'v1',text:'CICIL 1–2 PARAGRAF TESIS'},{id:'v2',text:'RAPIKAN FILE DI LAPTOP'}] },
+  4: { cat:'sw', label:'Software', items:[{id:'v1',text:'CICIL 1–2 PARAGRAF TESIS'},{id:'v2',text:'RAPIKAN FILE DI LAPTOP'}] },
+  5: { cat:'so', label:'Sosial',   items:[{id:'v1',text:'SAPA 1–2 ORANG DENGAN KALIMAT PENDEK'},{id:'v2',text:'TANYA KABAR TETANGGA / PENJUAL'}] },
+  6: { cat:'re', label:'Grounding',items:[{id:'v1',text:'BERSIHKAN KAMAR'},{id:'v2',text:'RAPIKAN MEJA KERJA SECARA FISIK'}] },
+  0: { cat:'re', label:'Recharge', items:[{id:'v1',text:'JALAN SANTAI LEBIH LAMA'},{id:'v2',text:'SIAPKAN STOK VITAMIN & KEPERLUAN SENIN'}] },
 };
 
 const DAY_NAMES   = ['Min','Sen','Sel','Rab','Kam','Jum','Sab'];
@@ -988,14 +991,22 @@ function renderStats(){
 
   // Bar chart
   const chart = document.getElementById('bar-chart');
+  const dayHeader = document.getElementById('bar-day-header');
   chart.innerHTML = '';
+  dayHeader.innerHTML = '';
   data.forEach((d,i)=>{
     const s = d.stats;
     const isToday = d.date===todayS;
-    const hw = s ? Math.round(s.hw/100*50) : 0;
-    const sw = s ? Math.round(s.sw/100*50) : 0;
-    const so = s ? Math.round(s.so/100*50) : 0;
+    const hw = s ? Math.round(s.hw/100*22) : 0;
+    const sw = s ? Math.round(s.sw/100*22) : 0;
+    const so = s ? Math.round(s.so/100*22) : 0;
     const dayDate = new Date(d.date);
+    // Day name header cell
+    const hc = document.createElement('div');
+    hc.className = 'bar-day-header-cell'+(isToday?' is-today':'');
+    hc.textContent = DAY_NAMES[dayDate.getDay()];
+    dayHeader.appendChild(hc);
+    // Bar column (no label inside)
     const el = document.createElement('div');
     el.className = 'bar-day'+(isToday?' is-today':'');
     el.innerHTML = `
@@ -1004,8 +1015,7 @@ function renderStats(){
         <div class="bar-seg so" style="height:${so}px"></div>
         <div class="bar-seg sw" style="height:${sw}px"></div>
         <div class="bar-seg hw" style="height:${hw}px"></div>
-      </div>
-      <div class="bar-day-label">${DAY_NAMES[dayDate.getDay()]}</div>`;
+      </div>`;
     chart.appendChild(el);
   });
 
